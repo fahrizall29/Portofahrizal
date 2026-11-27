@@ -1,303 +1,1465 @@
-<!DOCTYPE html>
-<html lang="id" data-theme="dark">
+<!doctype html>
+<html lang="id">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Portfolio Muhammad Fahrizal - Corporate Communication, Visual Media, Event Coordination, dan Client Relations.">
-    <meta name="author" content="Muhammad Fahrizal">
-    <meta property="og:title" content="Muhammad Fahrizal — Corporate Communication & Visual Media">
-    <meta property="og:description"
-        content="Corporate Communication, Client Relations, Visual Media, Social Media, Event Coordination, dan IT Support.">
-    <meta property="og:image" content="potrait-formal.jpg">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <title>Muhammad Fahrizal — Corporate Communication | Visual Media | Event</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muhammad Fahrizal | Lulusan Sistem Informasi - Portofolio</title>
+  <meta name="description"
+    content="Portofolio Muhammad Fahrizal, lulusan S1 Sistem Informasi Universitas Dian Nuswantoro. Berisi proyek analisis sistem, data, aplikasi web, dukungan IT, dan produksi konten." />
+  <meta property="og:title" content="Muhammad Fahrizal | Portofolio Sistem Informasi dan Kreatif" />
+  <meta property="og:description" content="Proyek kuliah, pengalaman kerja, dan karya visual Muhammad Fahrizal." />
+  <meta property="og:image" content="potrait-formal.jpg" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23070708%22/><text y=%22.75em%22 x=%22.15em%22 font-size=%2265%22 font-family=%22sans-serif%22 font-weight=%22800%22 fill=%22%23e52b35%22>MF</text></svg>" />
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Custom Stylesheet -->
-    <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 
 <body>
 
-    <!-- Floating Navigation -->
-    <header class="header" id="header">
-        <div class="nav-container">
-            <a href="#hero" class="logo">
-                <span>MF</span>
+  <!-- SITE HEADER / NAVIGAITON -->
+  <header class="nav" id="site-nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Beranda Muhammad Fahrizal">
+        M. FAHRIZAL<span class="brand-dot">.</span>
+      </a>
+
+      <nav class="nav-links" id="primary-navigation" aria-label="Navigasi utama">
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#skills" class="nav-link">Keahlian</a>
+        <a href="#projects" class="nav-link">Proyek</a>
+        <a href="#creative" class="nav-link">Karya Visual</a>
+        <a href="#experience" class="nav-link">Pengalaman</a>
+        <a href="#certifications" class="nav-link">Sertifikat</a>
+        <a href="#contact" class="nav-link">Kontak</a>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta-btn">Hubungi Saya &rarr;</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Buka atau tutup menu" aria-expanded="false"
+        aria-controls="primary-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="nav-progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- 00 / HERO SCENE -->
+    <section id="top" class="hero">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="hero-halo"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <!-- Hero Left Column: Editorial Information -->
+        <div class="hero-content">
+          <p class="hero-kicker">
+            <span class="eyebrow-dot"></span> Portofolio Muhammad Fahrizal
+          </p>
+
+          <h1 class="hero-title">
+            <span class="title-first">MUHAMMAD</span>
+            <span class="title-last">FAHRIZAL<span class="accent-dot">.</span></span>
+          </h1>
+
+          <p class="hero-lead">
+            Lulusan Sistem Informasi. Minat pada analisis sistem, data, dan media kreatif.
+          </p>
+
+          <div class="hero-roles">
+            <span>Analisis sistem</span>
+            <span class="bullet">&bull;</span>
+            <span>Proses Bisnis</span>
+            <span class="bullet">&bull;</span>
+            <span>Web dan Aplikasi</span>
+            <span class="bullet">&bull;</span>
+            <span>Analisis data</span>
+            <span class="bullet">&bull;</span>
+            <span>IT Support</span>
+          </div>
+
+          <p class="hero-bio">
+            Saya lulusan Sistem Informasi UDINUS. Saya pernah membantu administrasi IT, menganalisis proses, mengolah
+            data, dan membuat konten visual. Di halaman ini saya merangkum proyek kuliah dan pengalaman kerja.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              Lihat Proyek <span aria-hidden="true">&searr;</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              Hubungi Saya <span aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat-item">
+              <strong>3.54</strong>
+              <span>IPK / 4,00</span>
+            </div>
+            <div class="hero-stat-item">
+              <strong>IT + VISUAL</strong>
+              <span>Sistem Informasi dan Kreatif</span>
+            </div>
+            <div class="hero-stat-item">
+              <strong>UDINUS</strong>
+              <span>S1 Sistem Informasi</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Cinematic Portrait Framing -->
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <img src="potrait-formal.jpg" alt="Potret formal Muhammad Fahrizal, S1 Sistem Informasi" width="1080"
+              height="1350" fetchpriority="high" />
+            <div class="hero-avail-badge">
+              <span class="status-indicator"></span>
+              <div>
+                <strong>Open to IT Opportunities</strong>
+                <span>Entry-level &bull; Full-time &bull; On-site / Remote</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll ke bagian tentang saya">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </a>
+    </section>
+
+    <!-- 01 / ABOUT (THE PERSON) -->
+    <section id="about" class="section section-alt">
+      <div class="watermark-bg" aria-hidden="true">PERSON</div>
+      <div class="container editorial-grid">
+        <div class="editorial-sidebar reveal-left">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Tentang Saya</p>
+          <h2 class="section-title">Tentang<br>Saya<span class="accent-dot">.</span></h2>
+          <p class="section-desc">
+            Saya lulusan Sistem Informasi dengan minat pada analisis kebutuhan, pengelolaan data, dan dukungan IT.
+          </p>
+        </div>
+
+        <div class="about-content reveal-right">
+          <p class="about-narrative">
+            Saya menyelesaikan S1 Sistem Informasi di <strong>Universitas Dian Nuswantoro</strong> dengan IPK
+            <strong>3,54/4,00</strong>. Selama kuliah, saya belajar analisis dan perancangan sistem, basis data,
+            pemodelan proses dengan BPMN, serta membuat beberapa aplikasi web dan mobile.
+          </p>
+          <p class="about-narrative">
+            Saat magang di Disnaker Kabupaten Batang, saya membantu administrasi data dan pengelolaan informasi di
+            Batang Karir. Saya juga pernah menangani foto dan konten media sosial. Pengalaman ini membiasakan saya
+            bekerja dengan data, jadwal, dan kebutuhan tim.
+          </p>
+
+          <div class="capabilities-grid">
+            <div class="capability-card">
+              <svg class="capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Analisis dan perancangan sistem</span>
+            </div>
+
+            <div class="capability-card">
+              <svg class="capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Analisis data dan basis data</span>
+            </div>
+
+            <div class="capability-card">
+              <svg class="capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Pengembangan Web dan Aplikasi</span>
+            </div>
+
+            <div class="capability-card">
+              <svg class="capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Technical Documentation &amp; IT Support</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / TOOLKIT (SKILLS) -->
+    <section id="skills" class="section">
+      <div class="watermark-bg" aria-hidden="true">TOOLKIT</div>
+      <div class="container editorial-grid">
+        <div class="editorial-sidebar reveal-left">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Keahlian</p>
+          <h2 class="section-title">Area<br>Kemampuan<span class="accent-dot">.</span></h2>
+          <p class="section-desc">
+            Kemampuan yang saya pakai dalam tugas kuliah, proyek, dan pekerjaan.
+          </p>
+        </div>
+
+        <div class="skills-grid reveal-right">
+          <!-- Skill Cluster 1 -->
+          <div class="skill-cluster">
+            <div class="skill-cluster-header">
+              <h3 class="skill-cluster-title">System Analysis</h3>
+              <span class="skill-cluster-idx">01</span>
+            </div>
+            <ul class="skill-list">
+              <li><span class="dash"></span>Requirement Gathering &amp; Analysis</li>
+              <li><span class="dash"></span>System Analysis &amp; Design</li>
+              <li><span class="dash"></span>Use Case Diagram &amp; Activity Diagram</li>
+              <li><span class="dash"></span>Class Diagram &amp; ERD Modeling</li>
+              <li><span class="dash"></span>Technical &amp; Functional Documentation</li>
+            </ul>
+          </div>
+
+          <!-- Skill Cluster 2 -->
+          <div class="skill-cluster">
+            <div class="skill-cluster-header">
+              <h3 class="skill-cluster-title">Data &amp; Database</h3>
+              <span class="skill-cluster-idx">02</span>
+            </div>
+            <ul class="skill-list">
+              <li><span class="dash"></span>SQL &amp; Relational Database (MySQL)</li>
+              <li><span class="dash"></span>Microsoft Excel (Pivot Table, VLOOKUP, XLOOKUP)</li>
+              <li><span class="dash"></span>Data Cleaning &amp; Exploratory Analysis</li>
+              <li><span class="dash"></span>Data Visualization &amp; Dashboards</li>
+              <li><span class="dash"></span>Google Looker Studio</li>
+            </ul>
+          </div>
+
+          <!-- Skill Cluster 3 -->
+          <div class="skill-cluster">
+            <div class="skill-cluster-header">
+              <h3 class="skill-cluster-title">Web &amp; Application</h3>
+              <span class="skill-cluster-idx">03</span>
+            </div>
+            <ul class="skill-list">
+              <li><span class="dash"></span>HTML5, CSS3, JavaScript</li>
+              <li><span class="dash"></span>Python &amp; Flask Web Framework</li>
+              <li><span class="dash"></span>Flutter &amp; Dart Mobile Development</li>
+              <li><span class="dash"></span>Figma (UI/UX Wireframing &amp; Prototyping)</li>
+              <li><span class="dash"></span>RESTful API Integration</li>
+            </ul>
+          </div>
+
+          <!-- Skill Cluster 4 -->
+          <div class="skill-cluster">
+            <div class="skill-cluster-header">
+              <h3 class="skill-cluster-title">Business Process</h3>
+              <span class="skill-cluster-idx">04</span>
+            </div>
+            <ul class="skill-list">
+              <li><span class="dash"></span>BPMN 2.0 Process Modeling (AS-IS &amp; TO-BE)</li>
+              <li><span class="dash"></span>Business Process Reengineering (BPR)</li>
+              <li><span class="dash"></span>Root Cause Analysis (Fishbone Diagram)</li>
+              <li><span class="dash"></span>Standard Operating Procedure (SOP) Formulation</li>
+              <li><span class="dash"></span>Gap Analysis &amp; Workflow Optimization</li>
+            </ul>
+          </div>
+
+          <!-- Skill Cluster 5 -->
+          <div class="skill-cluster">
+            <div class="skill-cluster-header">
+              <h3 class="skill-cluster-title">IT Support &amp; Network</h3>
+              <span class="skill-cluster-idx">05</span>
+            </div>
+            <ul class="skill-list">
+              <li><span class="dash"></span>Hardware &amp; Software Troubleshooting</li>
+              <li><span class="dash"></span>Windows OS Configuration &amp; Maintenance</li>
+              <li><span class="dash"></span>TCP/IP, Subnetting &amp; IP Addressing</li>
+              <li><span class="dash"></span>LAN &amp; Wi-Fi Network Administration</li>
+            </ul>
+          </div>
+
+          <!-- Skill Cluster 6 -->
+          <div class="skill-cluster">
+            <div class="skill-cluster-header">
+              <h3 class="skill-cluster-title">Tools &amp; Production</h3>
+              <span class="skill-cluster-idx">06</span>
+            </div>
+            <ul class="skill-list">
+              <li><span class="dash"></span>Git Version Control &amp; GitHub</li>
+              <li><span class="dash"></span>Microsoft Office Suite (Word, Excel, PPT)</li>
+              <li><span class="dash"></span>Adobe Creative Suite &amp; Canva</li>
+              <li><span class="dash"></span>Google Workspace &amp; Collaboration Platforms</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / SELECTED WORK (CINEMAITC HORIZONTAL PINNED TRACK) -->
+    <section id="projects" class="horizontal-scroll-section">
+      <div class="horizontal-sticky-stage">
+        <div class="container">
+          <div class="horizontal-header-bar">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-dot"></span> Proyek Pilihan</p>
+              <h2 class="section-title">Proyek Sistem dan Aplikasi<span class="accent-dot">.</span></h2>
+            </div>
+            <p class="section-desc">
+              Proyek kuliah dalam analisis proses, pengelolaan data, dan pembuatan aplikasi. Scroll untuk melihat
+              detailnya.
+            </p>
+          </div>
+
+          <div class="horizontal-track-container">
+            <div class="horizontal-track">
+
+              <!-- PROJECT 01 -->
+              <article class="horizontal-card">
+                <div>
+                  <div class="project-top">
+                    <span class="project-idx">01</span>
+                    <div class="project-header-info">
+                      <h3 class="project-title">Sistem POS &amp; Manajemen Stok - SPBU Pertamina</h3>
+                      <p class="project-role">Proyek mandiri &bull; Pengembangan sistem &bull; 2026 &bull; Dalam
+                        pengembangan</p>
+                      <div class="project-tags">
+                        <span class="project-tag">Laravel</span>
+                        <span class="project-tag">TypeScript</span>
+                        <span class="project-tag">Vite</span>
+                        <span class="project-tag">Web POS</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="project-grid-details">
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Latar belakang</p>
+                      <p class="project-detail-text">
+                        Pencatatan stok BBM masuk dan keluar serta pendapatan di SPBU 44.512.17, perlu
+                        dipantau
+                        dengan lebih rapi agar data stok dan pendapatan mudah dicek.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Yang saya lakukan</p>
+                      <p class="project-detail-text">
+                        Saya merancang dan membangun sistem berbasis web untuk mencatat stok BBM masuk dan keluar serta
+                        pendapatan.
+                        Backend memakai Laravel (PHP), sedangkan frontend berupa SPA dengan Vite dan TypeScript.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Pendekatan</p>
+                      <p class="project-detail-text">
+                        Backend dan frontend saya pisahkan menjadi dua proyek yang berkomunikasi lewat API,
+                        sehingga masing-masing lebih mudah dikembangkan dan dirawat.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Status</p>
+                      <p class="project-detail-text">
+                        Sistem masih dalam pengembangan aktif dan belum di-deploy.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- PROJECT 02 -->
+              <article class="horizontal-card">
+                <div>
+                  <div class="project-top">
+                    <span class="project-idx">02</span>
+                    <div class="project-header-info">
+                      <h3 class="project-title">Business Process Reengineering - EMEFDI Store</h3>
+                      <p class="project-role">Proyek akhir kuliah &bull; Analisis sistem &bull; 2026</p>
+                      <a class="project-link"
+                        href="https://drive.google.com/file/d/1TkpbEA3eHJ3mfxQMPoCtOhXN9q14Ds3V/view?usp=sharing"
+                        target="_blank" rel="noopener noreferrer">Buka dokumen proyek <span
+                          aria-hidden="true">&nearr;</span></a>
+                      <div class="project-tags">
+                        <span class="project-tag">BPMN 2.0</span>
+                        <span class="project-tag">BPR</span>
+                        <span class="project-tag">Fishbone</span>
+                        <span class="project-tag">System Blueprint</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="project-grid-details">
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Latar belakang</p>
+                      <p class="project-detail-text">
+                        Pengelolaan stok barang dan pencatatan transaksi penjualan masih manual, memicu disparitas data
+                        inventaris, keterlambatan pelaporan keuangan, dan inefisiensi alur kerja harian.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Yang saya lakukan</p>
+                      <p class="project-detail-text">
+                        Saya mewawancarai pemilik dan mengamati alur kerja toko, lalu menggambar proses saat ini dan
+                        usulan proses dengan BPMN. Saya juga merangkum penyebab masalah memakai diagram Fishbone dan
+                        membuat diagram Use Case serta Class.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Pendekatan</p>
+                      <p class="project-detail-text">
+                        Saya menyusun rancangan proses dan kebutuhan sistem untuk pencatatan stok, transaksi penjualan,
+                        dan pengadaan barang.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Hasil</p>
+                      <p class="project-detail-text">
+                        Proyek ini menghasilkan pemetaan proses AS-IS dan TO-BE, diagram sistem, serta rekomendasi
+                        perbaikan alur kerja.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- PROJECT 03 -->
+              <article class="horizontal-card">
+                <div>
+                  <div class="project-top">
+                    <span class="project-idx">03</span>
+                    <div class="project-header-info">
+                      <h3 class="project-title">E-KRB Batang - Dashboard Kawasan Rawan Bencana</h3>
+                      <p class="project-role">Analisis data dan web &bull; Layanan publik &bull; 2026</p>
+                      <a class="project-link" href="https://fahrizall29.github.io/ekrb-batang/" target="_blank"
+                        rel="noopener noreferrer">Buka dashboard <span aria-hidden="true">&nearr;</span></a>
+                      <div class="project-tags">
+                        <span class="project-tag">Analisis Data</span>
+                        <span class="project-tag">Microsoft Excel</span>
+                        <span class="project-tag">HTML5 / CSS3</span>
+                        <span class="project-tag">GitHub Pages</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="project-grid-details">
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Latar belakang</p>
+                      <p class="project-detail-text">
+                        Proyek ini menyajikan data kawasan rawan bencana di Kabupaten Batang yang sebelumnya berbentuk
+                        tabel.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Yang saya lakukan</p>
+                      <p class="project-detail-text">
+                        Saya merapikan dan mengelompokkan data menggunakan Microsoft Excel sebelum menyiapkannya untuk
+                        ditampilkan.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Pendekatan</p>
+                      <p class="project-detail-text">
+                        Saya membuat halaman web yang menampilkan ringkasan data dan visualisasi kawasan rawan bencana,
+                        lalu menerbitkannya melalui GitHub Pages.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Hasil</p>
+                      <p class="project-detail-text">
+                        Proyek ini menghasilkan dashboard web untuk membaca ringkasan data kawasan rawan bencana.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- PROJECT 04 -->
+              <article class="horizontal-card">
+                <div>
+                  <div class="project-top">
+                    <span class="project-idx">04</span>
+                    <div class="project-header-info">
+                      <h3 class="project-title">Academic Information System (SIAKAD)</h3>
+                      <p class="project-role">Aplikasi web &bull; Proyek kuliah &bull; 2024</p>
+                      <a class="project-link"
+                        href="https://drive.google.com/file/d/1oIy0Tzo34tG0cTGxo-iasuKsbbvpgPo8/view?usp=sharing"
+                        target="_blank" rel="noopener noreferrer">Buka dokumen proyek <span
+                          aria-hidden="true">&nearr;</span></a>
+                      <div class="project-tags">
+                        <span class="project-tag">Python (Flask)</span>
+                        <span class="project-tag">MySQL</span>
+                        <span class="project-tag">BPMN</span>
+                        <span class="project-tag">Role-Based Access</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="project-grid-details">
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Latar belakang</p>
+                      <p class="project-detail-text">
+                        Proyek kuliah untuk mengelola KRS, jadwal kuliah, dan nilai dengan akses berbeda bagi admin,
+                        dosen, dan mahasiswa.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Yang saya lakukan</p>
+                      <p class="project-detail-text">
+                        Saya memetakan hak akses tiap pengguna dan merancang ERD yang memisahkan data mahasiswa, mata
+                        kuliah, dan transaksi akademik.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Pendekatan</p>
+                      <p class="project-detail-text">
+                        Saya membuat aplikasi web dengan Flask dan MySQL untuk registrasi kuliah, perhitungan IPK, dan
+                        cetak transkrip.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Hasil</p>
+                      <p class="project-detail-text">
+                        Proyek ini menghasilkan aplikasi SIAKAD untuk simulasi administrasi akademik.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- PROJECT 05 -->
+              <article class="horizontal-card">
+                <div>
+                  <div class="project-top">
+                    <span class="project-idx">05</span>
+                    <div class="project-header-info">
+                      <h3 class="project-title">Mobile Menu &amp; Cashier Application</h3>
+                      <p class="project-role">Aplikasi mobile &bull; Proyek kuliah &bull; 2024</p>
+                      <a class="project-link"
+                        href="https://drive.google.com/file/d/1tz_RahrYd-xTTuLQb2k9LOfyWZbQDaKw/view?usp=sharing"
+                        target="_blank" rel="noopener noreferrer">Buka dokumen proyek <span
+                          aria-hidden="true">&nearr;</span></a>
+                      <div class="project-tags">
+                        <span class="project-tag">Flutter</span>
+                        <span class="project-tag">Dart</span>
+                        <span class="project-tag">Mobile POS</span>
+                        <span class="project-tag">State Management</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="project-grid-details">
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Latar belakang</p>
+                      <p class="project-detail-text">
+                        Proyek aplikasi kasir untuk memilih menu, mencatat pesanan, dan menghitung transaksi.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Yang saya lakukan</p>
+                      <p class="project-detail-text">
+                        Saya menyusun alur pemesanan, keranjang, pilihan pembayaran, dan navigasi aplikasi.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Pendekatan</p>
+                      <p class="project-detail-text">
+                        Saya membuat aplikasi dengan Flutter dan Dart. Fitur yang dikerjakan mencakup katalog menu,
+                        subtotal, dan ringkasan transaksi.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Hasil</p>
+                      <p class="project-detail-text">
+                        Proyek ini menghasilkan aplikasi kasir mobile dengan alur dari pemilihan menu sampai pembayaran.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- PROJECT 06 -->
+              <article class="horizontal-card">
+                <div>
+                  <div class="project-top">
+                    <span class="project-idx">06</span>
+                    <div class="project-header-info">
+                      <h3 class="project-title">Library Information &amp; Cashier System</h3>
+                      <p class="project-role">Aplikasi desktop &bull; Proyek kuliah &bull; 2024</p>
+                      <a class="project-link"
+                        href="https://drive.google.com/file/d/1GB-oRQyqnftWD3hRS_gmq9J8gf5fvkug/view?usp=sharing"
+                        target="_blank" rel="noopener noreferrer">Buka dokumen proyek <span
+                          aria-hidden="true">&nearr;</span></a>
+                      <div class="project-tags">
+                        <span class="project-tag">C++</span>
+                        <span class="project-tag">Data Structures</span>
+                        <span class="project-tag">File Handling</span>
+                        <span class="project-tag">Desktop App</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="project-grid-details">
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Latar belakang</p>
+                      <p class="project-detail-text">
+                        Proyek aplikasi desktop untuk mencatat peminjaman, pengembalian, dan denda keterlambatan buku.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Yang saya lakukan</p>
+                      <p class="project-detail-text">
+                        Saya merancang pencarian buku, pencatatan anggota, dan aturan perhitungan denda.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Pendekatan</p>
+                      <p class="project-detail-text">
+                        Saya membuat program C++ untuk mengelola katalog, anggota, peminjaman, dan pengembalian. Data
+                        disimpan menggunakan file.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Hasil</p>
+                      <p class="project-detail-text">
+                        Proyek ini menghasilkan program perpustakaan berbasis C++ dengan penyimpanan data melalui file.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- PROJECT 07 -->
+              <article class="horizontal-card">
+                <div>
+                  <div class="project-top">
+                    <span class="project-idx">07</span>
+                    <div class="project-header-info">
+                      <h3 class="project-title">Evaluasi Website Batang Karir dengan PIECES</h3>
+                      <p class="project-role">Evaluasi situs &bull; Layanan publik &bull; 2025</p>
+                      <a class="project-link"
+                        href="https://drive.google.com/file/d/15a5F0QhJQD_Gfxq_egF2WFmcBqneR55M/view?usp=sharing"
+                        target="_blank" rel="noopener noreferrer">Buka dokumen proyek <span
+                          aria-hidden="true">&nearr;</span></a>
+                      <div class="project-tags">
+                        <span class="project-tag">PIECES Method</span>
+                        <span class="project-tag">Analisis Sistem</span>
+                        <span class="project-tag">Proses Bisnis</span>
+                        <span class="project-tag">UX Evaluation</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="project-grid-details">
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Latar belakang</p>
+                      <p class="project-detail-text">
+                        Proyek evaluasi situs Batang Karir, layanan informasi lowongan kerja milik Disnaker Kabupaten
+                        Batang.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Yang saya lakukan</p>
+                      <p class="project-detail-text">
+                        Saya mengamati penggunaan situs dan menilainya dengan enam aspek PIECES: kinerja, informasi,
+                        ekonomi, pengendalian, efisiensi, dan layanan.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Pendekatan</p>
+                      <p class="project-detail-text">
+                        Saya mencatat temuan pada tiap aspek dan menyusun usulan perbaikan untuk situs.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Hasil</p>
+                      <p class="project-detail-text">
+                        Proyek ini menghasilkan hasil evaluasi dan daftar rekomendasi berdasarkan enam aspek PIECES.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- PROJECT 08 -->
+              <article class="horizontal-card">
+                <div>
+                  <div class="project-top">
+                    <span class="project-idx">08</span>
+                    <div class="project-header-info">
+                      <h3 class="project-title">Optimasi Pendapatan Barbershop - Program Linear</h3>
+                      <p class="project-role">Riset operasi &bull; Analisis usaha &bull; 2025</p>
+                      <a class="project-link"
+                        href="https://drive.google.com/file/d/1D01itD9t-_9J8m4ZFIoJGs5lrURpKEVC/view?usp=sharing"
+                        target="_blank" rel="noopener noreferrer">Buka dokumen proyek <span
+                          aria-hidden="true">&nearr;</span></a>
+                      <div class="project-tags">
+                        <span class="project-tag">Linear Programming</span>
+                        <span class="project-tag">Operations Research</span>
+                        <span class="project-tag">Simplex Method</span>
+                        <span class="project-tag">Business Analysis</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="project-grid-details">
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Latar belakang</p>
+                      <p class="project-detail-text">
+                        Studi ini membahas cara menentukan kombinasi layanan di Gamal Barbershop dengan mempertimbangkan
+                        waktu dan kapasitas
+                        berdasarkan kendala waktu operasional dan kapasitas layanan.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Yang saya lakukan</p>
+                      <p class="project-detail-text">
+                        Saya menyusun model program linear dari batas waktu dan kapasitas, lalu mencari kombinasi
+                        layanan dengan metode grafik dan simpleks.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Pendekatan</p>
+                      <p class="project-detail-text">
+                        Model tersebut digunakan untuk membandingkan kombinasi layanan yang mungkin berdasarkan batas
+                        yang ditetapkan.
+                      </p>
+                    </div>
+
+                    <div class="project-detail-box">
+                      <p class="project-detail-label">Hasil</p>
+                      <p class="project-detail-text">
+                        Proyek ini menghasilkan model dan kombinasi layanan yang memberi nilai pendapatan tertinggi
+                        menurut asumsi tugas.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+          </div>
+
+          <!-- Bottom Track Progress Indicator -->
+          <div class="horizontal-indicator-bar" aria-hidden="true">
+            <span
+              style="font-family: var(--font-display); font-size: 0.72rem; letter-spacing: 0.16em; color: var(--fg-muted);">Progres
+              proyek</span>
+            <div class="track-progress-line">
+              <div class="track-progress-fill"></div>
+            </div>
+            <span style="font-family: var(--font-display); font-size: 0.85rem; font-weight: 800; color: #ffffff;">
+              <span class="current-card-num" style="color: var(--accent);">01</span> / 08
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / SERTIFIKASI & KOMUNIKASI -->
+    <section id="creative" class="section section-alt">
+      <div class="watermark-bg" aria-hidden="true">SKILLS</div>
+      <div class="container">
+        <div class="editorial-grid">
+          <div class="editorial-sidebar reveal-left">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Pendukung Kompetensi</p>
+            <h2 class="section-title">Sertifikasi dan<br>Komunikasi Visual<span class="accent-dot">.</span></h2>
+            <p class="section-desc">
+              Selain kemampuan teknis di bidang sistem informasi, saya terbiasa menyusun dokumentasi, menyajikan
+              informasi secara visual, dan berkoordinasi lintas tim. Kemampuan ini membantu saya menjembatani
+              kebutuhan bisnis dan solusi teknis.
+            </p>
+          </div>
+
+          <div class="reveal-right">
+            <div class="creative-gallery">
+              <!-- Featured: Data Analysis -->
+              <div class="creative-card featured">
+                <div class="creative-media-wrap">
+                  <img src="data analisis.jpg" alt="Sertifikat Exploratory Data Analysis dari IBM" loading="lazy"
+                    width="800" height="600" />
+                </div>
+                <div class="creative-overlay">
+                  <strong>Data Analysis</strong>
+                  <span>IBM / Coursera</span>
+                </div>
+              </div>
+
+              <!-- Secondary: UX Design -->
+              <div class="creative-card">
+                <div class="creative-media-wrap">
+                  <img src="google ui ux.jpg" alt="Sertifikat UX Design dari Google" loading="lazy"
+                    width="800" height="600" />
+                </div>
+                <div class="creative-overlay">
+                  <strong>UX Design</strong>
+                  <span>Google</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cross-functional strengths -->
+            <div class="creative-roles-bar">
+              <div class="creative-role-item">
+                <strong>Dokumentasi</strong>
+                <span>Menyusun materi visual dan laporan yang mudah dipahami</span>
+              </div>
+              <div class="creative-role-item">
+                <strong>Komunikasi</strong>
+                <span>Menyampaikan informasi ke audiens teknis maupun non-teknis</span>
+              </div>
+              <div class="creative-role-item">
+                <strong>Koordinasi</strong>
+                <span>Pengalaman bekerja dalam tim dan operasional event</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / THE JOURNEY (EXPERIENCE & ACITVIITES) -->
+    <section id="experience" class="section">
+      <div class="watermark-bg" aria-hidden="true">JOURNEY</div>
+      <div class="container">
+        <div class="editorial-grid" style="margin-bottom: 4rem;">
+          <div class="editorial-sidebar reveal-left">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Pengalaman</p>
+            <h2 class="section-title">Pengalaman<br>Kerja<span class="accent-dot">.</span></h2>
+            <p class="section-desc">
+              Pengalaman saya mencakup produksi konten, fotografi, dukungan IT, administrasi, dan operasional acara.
+            </p>
+          </div>
+          <div></div>
+        </div>
+
+        <!-- Experience Cards Grid -->
+        <div class="exp-cards-grid reveal-on-scroll">
+
+          <!-- Exp Card 1 -->
+          <div class="exp-card">
+            <div class="exp-card-header">
+              <div class="exp-card-badge">Freelance</div>
+              <span class="exp-card-period">Jan 2025 &ndash; Jul 2026</span>
+            </div>
+            <h3 class="exp-card-role">Creative Specialist</h3>
+            <p class="exp-card-org">SCARS_ID <span class="exp-card-loc">&bull; Semarang &bull; On-site</span></p>
+            <ul class="exp-card-bullets">
+              <li>Menyusun ide, memotret, merekam, dan menyunting konten untuk kebutuhan otomotif dan kampanye digital.
+              </li>
+              <li>Membuat materi visual yang mengikuti identitas merek dan kebutuhan kanal media sosial.</li>
+              <li>Berkoordinasi dengan klien dan tim kreatif dari pembahasan konsep hingga materi siap digunakan.</li>
+            </ul>
+            <div class="exp-card-skills">
+              <span>Photography</span><span>Videography</span><span>Graphic Design</span><span>Content Creation</span>
+            </div>
+          </div>
+
+          <!-- Exp Card 2 -->
+          <div class="exp-card">
+            <div class="exp-card-header">
+              <div class="exp-card-badge">Freelance</div>
+              <span class="exp-card-period">Feb 2025 &ndash; Sep 2025</span>
+            </div>
+            <h3 class="exp-card-role">Content Specialist</h3>
+            <p class="exp-card-org">The Vallery Aesthetic Clinic <span class="exp-card-loc">&bull; Semarang &bull;
+                Hybrid</span></p>
+            <ul class="exp-card-bullets">
+              <li>Membuat konten promosi untuk Instagram dan TikTok tentang layanan klinik.</li>
+              <li>Menangani proses produksi dari perencanaan dan pengambilan gambar sampai penyuntingan video.</li>
+              <li>Menjaga tampilan konten tetap sesuai dengan identitas klinik.</li>
+            </ul>
+            <div class="exp-card-skills">
+              <span>Content Creation</span><span>Social Media Marketing</span><span>Video Editing</span>
+            </div>
+          </div>
+
+          <!-- Exp Card 3 -->
+          <div class="exp-card">
+            <div class="exp-card-header">
+              <div class="exp-card-badge">Freelance</div>
+              <span class="exp-card-period">Jul 2024 &ndash; Jun 2025</span>
+            </div>
+            <h3 class="exp-card-role">Social Media Marketing Specialist</h3>
+            <p class="exp-card-org">Spikoe Nenek Moyang <span class="exp-card-loc">&bull; Semarang &bull; Hybrid</span>
+            </p>
+            <ul class="exp-card-bullets">
+              <li>Membantu mengelola media sosial melalui perencanaan konten, foto produk, video, dan materi promosi.
+              </li>
+              <li>Membuat materi promosi yang menampilkan produk dan identitas merek.
+              </li>
+              <li>Menyunting foto dan video untuk publikasi digital.</li>
+            </ul>
+            <div class="exp-card-skills">
+              <span>Social Media Management</span><span>Content Planning</span><span>Photography</span>
+            </div>
+          </div>
+
+          <!-- Exp Card 4 -->
+          <div class="exp-card exp-card-featured">
+            <div class="exp-card-header">
+              <div class="exp-card-badge exp-card-badge-gov">Magang</div>
+              <span class="exp-card-period">Feb 2025 &ndash; Apr 2025</span>
+            </div>
+            <h3 class="exp-card-role">Information Technology Support Officer</h3>
+            <p class="exp-card-org">Kementerian Ketenagakerjaan RI - Disnaker Kabupaten Batang <span
+                class="exp-card-loc">&bull; Batang &bull; On-site</span></p>
+            <ul class="exp-card-bullets">
+              <li>Membantu administrasi sistem informasi dan memperbarui informasi lowongan di situs Batang Karir.</li>
+              <li>Mengolah catatan administrasi dengan Microsoft Excel, membantu memperbarui konten situs, dan
+                menyiapkan laporan.</li>
+              <li>Berkoordinasi dengan tim terkait untuk memeriksa informasi dan mencatat kendala pada sistem.</li>
+              <li>Mendapat pengalaman langsung di bidang IT Support dan administrasi layanan pemerintah daerah.</li>
+            </ul>
+            <div class="exp-card-skills">
+              <span>IT Support</span><span>Website Administration</span><span>Data Entry</span><span>Information
+                Systems</span>
+            </div>
+          </div>
+
+          <!-- Exp Card 5 -->
+          <div class="exp-card">
+            <div class="exp-card-header">
+              <div class="exp-card-badge">Self-employed</div>
+              <span class="exp-card-period">Nov 2020 &ndash; Aug 2024</span>
+            </div>
+            <h3 class="exp-card-role">Photographer</h3>
+            <p class="exp-card-org">Tarik.shoot <span class="exp-card-loc">&bull; Batang &bull; On-site</span></p>
+            <ul class="exp-card-bullets">
+              <li>Menerima pekerjaan foto dan video untuk klien, proyek kreatif, dan dokumentasi acara.</li>
+              <li>Mengurus pekerjaan dari diskusi kebutuhan dan pengambilan gambar hingga penyuntingan serta penyerahan
+                hasil.</li>
+            </ul>
+            <div class="exp-card-skills">
+              <span>Photography</span><span>Videography</span><span>Photo Retouching</span>
+            </div>
+          </div>
+
+          <!-- Exp Card 6 -->
+          <div class="exp-card">
+            <div class="exp-card-header">
+              <div class="exp-card-badge">Freelance</div>
+              <span class="exp-card-period">Jul 2023 &ndash; Sep 2023</span>
+            </div>
+            <h3 class="exp-card-role">Liaison Officer</h3>
+            <p class="exp-card-org">Valeasi Fest <span class="exp-card-loc">&bull; Pekalongan &bull; On-site</span></p>
+            <ul class="exp-card-bullets">
+              <li>Menjadi penghubung antara pengisi acara, panitia, dan tim operasional selama Valeasi Fest.</li>
+              <li>Membantu mengatur jadwal pengisi acara, transportasi, kebutuhan backstage, dan koordinasi di lokasi.
+              </li>
+            </ul>
+            <div class="exp-card-skills">
+              <span>Event Management</span><span>Coordination</span><span>Communication</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- VOLUNTEERING SUBSECITON -->
+        <div class="volunteer-section">
+          <div class="volunteer-header">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Kegiatan Sukarela</p>
+          </div>
+          <div class="volunteer-cards">
+
+            <!-- Relawan Card 1 -->
+            <div class="volunteer-card">
+              <div class="volunteer-card-top">
+                <div>
+                  <span class="volunteer-badge">Relawan</span>
+                  <h3 class="volunteer-role">Assistant Stage Manager</h3>
+                  <p class="volunteer-org">Ekspectanica &ldquo;Healing de Java&rdquo;, Semarang</p>
+                </div>
+                <div class="volunteer-meta">
+                  <span class="volunteer-period">Sep 2023 &bull; 1 mo</span>
+                  <span class="volunteer-cause">Seni dan budaya</span>
+                </div>
+              </div>
+              <p class="volunteer-desc">
+                Membantu persiapan panggung, perpindahan pengisi acara, dan koordinasi dengan tim produksi, tata suara,
+                serta tata cahaya. Saya juga membantu memastikan jadwal tampil mengikuti susunan acara.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 06 / CONITNUOUS LEARNING (CERITFICAITONS) -->
+    <section id="certifications" class="section section-alt">
+      <div class="watermark-bg" aria-hidden="true">CERTS</div>
+      <div class="container">
+        <div class="editorial-grid" style="margin-bottom: 3rem;">
+          <div class="reveal-left">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Sertifikat dan Pelatihan</p>
+            <h2 class="section-title">Sertifikat &amp; Pelatihan<span class="accent-dot">.</span></h2>
+          </div>
+          <div class="reveal-right">
+            <p class="section-desc">
+            </p>
+          </div>
+        </div>
+
+        <div class="certifications-grid reveal-on-scroll">
+          <!-- Cert 1 -->
+          <div class="cert-card" tabindex="0" role="button" data-img="bnsp data scientist.jpg"
+            data-title="Associate Data Scientist" data-issuer="BNSP &ndash; LSP Universitas Dian Nuswantoro">
+            <div class="cert-thumb">
+              <img src="bnsp data scientist.jpg" alt="Associate Data Scientist - BNSP" loading="lazy" />
+              <span class="cert-view-badge">Lihat sertifikat &nearr;</span>
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">Associate Data Scientist</h3>
+              <p class="cert-issuer">BNSP &ndash; LSP Universitas Dian Nuswantoro</p>
+            </div>
+          </div>
+
+          <!-- Cert 2 -->
+          <div class="cert-card" tabindex="0" role="button" data-img="google ui ux.jpg"
+            data-title="Foundations of User Experience (UX) Design" data-issuer="Google">
+            <div class="cert-thumb">
+              <img src="google ui ux.jpg" alt="Foundations of User Experience Design - Google" loading="lazy" />
+              <span class="cert-view-badge">Lihat sertifikat &nearr;</span>
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">Foundations of User Experience (UX) Design</h3>
+              <p class="cert-issuer">Google</p>
+            </div>
+          </div>
+
+          <!-- Cert 3 -->
+          <div class="cert-card" tabindex="0" role="button" data-img="machine learning capstone.jpg"
+            data-title="Machine Learning Capstone" data-issuer="IBM">
+            <div class="cert-thumb">
+              <img src="machine learning capstone.jpg" alt="Machine Learning Capstone - IBM" loading="lazy" />
+              <span class="cert-view-badge">Lihat sertifikat &nearr;</span>
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">Machine Learning Capstone</h3>
+              <p class="cert-issuer">IBM</p>
+            </div>
+          </div>
+
+          <!-- Cert 4 -->
+          <div class="cert-card" tabindex="0" role="button" data-img="reggresion.jpg"
+            data-title="Supervised Machine Learning: Regression" data-issuer="IBM">
+            <div class="cert-thumb">
+              <img src="reggresion.jpg" alt="Supervised Machine Learning: Regression - IBM" loading="lazy" />
+              <span class="cert-view-badge">Lihat sertifikat &nearr;</span>
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">Supervised Machine Learning: Regression</h3>
+              <p class="cert-issuer">IBM</p>
+            </div>
+          </div>
+
+          <!-- Cert 5 -->
+          <div class="cert-card" tabindex="0" role="button" data-img="data analisis.jpg"
+            data-title="Exploratory Data Analysis for Machine Learning" data-issuer="IBM / Coursera">
+            <div class="cert-thumb">
+              <img src="data analisis.jpg" alt="Exploratory Data Analysis for Machine Learning - IBM" loading="lazy" />
+              <span class="cert-view-badge">Lihat sertifikat &nearr;</span>
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">Exploratory Data Analysis for Machine Learning</h3>
+              <p class="cert-issuer">IBM / Coursera</p>
+            </div>
+          </div>
+
+          <!-- Cert 6 -->
+          <div class="cert-card" tabindex="0" role="button" data-img="web python.jpg"
+            data-title="Create Your First Web App with Python and Flask" data-issuer="Coursera">
+            <div class="cert-thumb">
+              <img src="web python.jpg" alt="Web App with Python and Flask - Coursera" loading="lazy" />
+              <span class="cert-view-badge">Lihat sertifikat &nearr;</span>
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">Web App with Python &amp; Flask</h3>
+              <p class="cert-issuer">Coursera</p>
+            </div>
+          </div>
+
+          <!-- Cert 7 -->
+          <div class="cert-card" tabindex="0" role="button" data-img="sertif ai.jpg"
+            data-title="AI Literacy for Everyone: Understand, Apply, Create" data-issuer="BASS Training Center">
+            <div class="cert-thumb">
+              <img src="sertif ai.jpg" alt="AI Literacy for Everyone - BASS" loading="lazy" />
+              <span class="cert-view-badge">Lihat sertifikat &nearr;</span>
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">AI Literacy for Everyone</h3>
+              <p class="cert-issuer">BASS Training Center</p>
+            </div>
+          </div>
+
+          <!-- Cert 8 -->
+          <div class="cert-card cert-card-pending" tabindex="0" role="button" data-img="toefl prediction.jpg"
+            data-title="TOEFL Prediction" data-issuer="Speaking Partner by Kampung Inggris">
+            <div class="cert-thumb">
+              <img src="toefl prediction.jpg" alt="TOEFL Prediction - Sertifikat Kemampuan Bahasa Inggris"
+                loading="lazy" />
+              <div class="cert-placeholder">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="6" y="6" width="36" height="36" rx="3" />
+                  <path d="M16 24h16M24 16v16" />
+                </svg>
+                <span>Dokumen sertifikat</span>
+              </div>
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">TOEFL Prediction</h3>
+              <p class="cert-issuer">Speaking Partner by Kampung Inggris</p>
+            </div>
+          </div>
+
+
+          <!-- Cert 10: Cisco Dasar -->
+          <div class="cert-card cert-card-pending" tabindex="0" role="button" data-img="cisco dasar.jpg"
+            data-title="Cisco Dasar" data-issuer="ID Networkers">
+            <div class="cert-thumb">
+              <img src="cisco dasar.jpg" alt="Cisco Dasar - ID Networkers" loading="lazy" />
+              <div class="cert-placeholder">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="6" y="6" width="36" height="36" rx="3" />
+                  <path d="M16 24h16M24 16v16" />
+                </svg>
+                <span>Dokumen sertifikat</span>
+              </div>
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">Cisco Dasar</h3>
+              <p class="cert-issuer">ID Networkers</p>
+            </div>
+          </div>
+
+          <!-- Cert 11: Mikrotik Dasar -->
+          <div class="cert-card cert-card-pending" tabindex="0" role="button" data-img="Mikrotik dasar.jpg"
+            data-title="Mikrotik Dasar" data-issuer="ID Networkers">
+            <div class="cert-thumb">
+              <img src="mikrotik dasar.jpg" alt="Mikrotik Dasar - ID Networkers" loading="lazy" />
+              <div class="cert-placeholder">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="6" y="6" width="36" height="36" rx="3" />
+                  <path d="M16 24h16M24 16v16" />
+                </svg>
+                <span>Dokumen sertifikat</span>
+              </div>
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">Mikrotik Dasar</h3>
+              <p class="cert-issuer">ID Networkers</p>
+            </div>
+          </div>
+
+          <!-- Cert 12: TOEFL Prediction -->
+          <div class="cert-card" tabindex="0" role="button" data-img="jaringan dasar.jpg"
+            data-title="Jaringan Komputer Dasar" data-issuer="ID-Networkers">
+            <div class="cert-thumb">
+              <img src="jaringan dasar.jpg" alt="Jaringan Komputer Dasar - ID-Networkers" loading="lazy" />
+              <span class="cert-view-badge">Lihat sertifikat &nearr;</span>
+            </div>
+            <div class="cert-meta">
+              <h3 class="cert-title">Jaringan Komputer Dasar</h3>
+              <p class="cert-issuer">ID-Networkers</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / EDUCAITON & STRENGTHS -->
+    <section id="education" class="section">
+      <div class="watermark-bg" aria-hidden="true">VALUES</div>
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="edu-section-header reveal-left">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Pendidikan</p>
+          <h2 class="section-title">Pendidikan &amp; Kompetensi<span class="accent-dot">.</span></h2>
+          <p class="section-desc">
+            Saya belajar Sistem Informasi di UDINUS dan pernah bekerja bersama tim kreatif serta tim layanan publik.
+          </p>
+        </div>
+
+        <!-- Formal Education Card -->
+        <div class="edu-card reveal-on-scroll">
+          <div class="edu-card-left">
+            <div class="edu-institution-block">
+              <p class="edu-label-tag">Perguruan tinggi</p>
+              <h3 class="edu-inst-name">Universitas Dian Nuswantoro</h3>
+              <p class="edu-degree-name">Sarjana Komputer (S.Kom) - S1 Sistem Informasi</p>
+              <p class="edu-faculty">Fakultas Ilmu Komputer &bull; Semarang</p>
+            </div>
+            <span class="edu-period-badge">Sep 2022 &ndash; Feb 2026</span>
+          </div>
+
+          <div class="edu-card-right">
+            <div class="edu-metric-pill">
+              <div class="edu-metric-value">
+                <span class="counter" data-target="3.54" data-decimals="2">3.54</span>
+                <span class="edu-metric-denom">/ 4.00</span>
+              </div>
+              <span class="edu-metric-label">IPK</span>
+            </div>
+            <div class="edu-metric-pill">
+              <div class="edu-metric-value">
+                <span>UDINUS</span>
+              </div>
+              <span class="edu-metric-label">Semarang</span>
+            </div>
+            <div class="edu-metric-pill">
+              <div class="edu-metric-value edu-metric-text">2026</div>
+              <span class="edu-metric-label">Tahun Lulus</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8 Core Personal Strengths -->
+        <div class="strengths-section reveal-on-scroll">
+          <p class="strengths-label eyebrow"><span class="eyebrow-dot"></span> Kompetensi</p>
+          <div class="strengths-grid">
+            <div class="strength-item">
+              <span class="strength-num">01</span>
+              <p class="strength-text"><strong>Analisis proses</strong>: Memetakan alur kerja dan kebutuhan sistem dalam
+                proyek EMEFDI Store.</p>
+            </div>
+
+            <div class="strength-item">
+              <span class="strength-num">02</span>
+              <p class="strength-text"><strong>Pengolahan data</strong>: Merapikan data dan menyiapkannya untuk
+                ditampilkan dalam proyek E-KRB Batang.</p>
+            </div>
+
+            <div class="strength-item">
+              <span class="strength-num">03</span>
+              <p class="strength-text"><strong>Pemodelan sistem</strong>: Membuat diagram kebutuhan dan rancangan basis
+                data untuk proyek SIAKAD.</p>
+            </div>
+
+            <div class="strength-item">
+              <span class="strength-num">04</span>
+              <p class="strength-text"><strong>Administrasi IT</strong>: Mengelola data dan memperbarui informasi
+                lowongan saat magang di Disnaker Batang.</p>
+            </div>
+
+            <div class="strength-item">
+              <span class="strength-num">05</span>
+              <p class="strength-text"><strong>Produksi konten</strong>: Menangani foto, video, dan materi media sosial
+                untuk beberapa usaha.</p>
+            </div>
+
+            <div class="strength-item">
+              <span class="strength-num">06</span>
+              <p class="strength-text"><strong>Analisis layanan</strong>: Menggunakan enam aspek PIECES untuk
+                mengevaluasi situs Batang Karir.</p>
+            </div>
+
+            <div class="strength-item">
+              <span class="strength-num">07</span>
+              <p class="strength-text"><strong>Fotografi</strong>: Mengelola sesi pemotretan dan penyuntingan untuk
+                klien serta acara.</p>
+            </div>
+
+            <div class="strength-item">
+              <span class="strength-num">08</span>
+              <p class="strength-text"><strong>Koordinasi acara</strong>: Membantu mengatur jadwal dan kebutuhan pengisi
+                acara di Valeasi Fest.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 08 / CONTACT & CLOSING SCENE -->
+    <section id="contact" class="contact-section">
+      <div class="contact-halo" aria-hidden="true"></div>
+      <div class="container contact-grid">
+        <!-- Contact Left Statement -->
+        <div class="reveal-left">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Kontak</p>
+          <h2 class="contact-hero-statement">Mari Terhubung<span class="accent-dot">.</span></h2>
+          <p class="contact-lead">
+            Saya terbuka untuk pekerjaan di bidang analisis sistem, pengelolaan data, dukungan IT, dan produksi konten.
+            Hubungi saya lewat salah satu kanal di bawah ini.
+          </p>
+
+          <div class="contact-links-list">
+            <!-- Email -->
+            <a href="mailto:fahrizal55250@gmail.com" class="contact-link-row">
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <div class="contact-link-meta">
+                <p class="contact-link-label">Email</p>
+                <p class="contact-link-value">fahrizal55250@gmail.com</p>
+              </div>
             </a>
 
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#hero" class="nav-link active">Beranda</a></li>
-                <li><a href="#experience" class="nav-link">Pengalaman</a></li>
-                <li><a href="#skills" class="nav-link">Keahlian</a></li>
-                <li><a href="#projects" class="nav-link">Karya Pilihan</a></li>
-                <li><a href="#certifications" class="nav-link">Sertifikasi</a></li>
-                <li><a href="#contact" class="nav-link">Kontak</a></li>
-            </ul>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/6285803165340" target="_blank" rel="noopener noreferrer" class="contact-link-row">
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg>
+              <div class="contact-link-meta">
+                <p class="contact-link-label">WhatsApp</p>
+                <p class="contact-link-value">+62 858 0316 5340</p>
+              </div>
+            </a>
 
-            <div class="nav-actions">
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark/Light Mode"
-                    title="Beralih Mode Gelap/Terang">
-                    <i class="fas fa-sun"></i>
-                </button>
+            <!-- LinkedIn -->
+            <a href="https://linkedin.com/in/muhammadfahrizal290504" target="_blank" rel="noopener noreferrer"
+              class="contact-link-row">
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <div class="contact-link-meta">
+                <p class="contact-link-label">LinkedIn</p>
+                <p class="contact-link-value">linkedin.com/in/muhammadfahrizal290504</p>
+              </div>
+            </a>
 
-                <button id="mobile-toggle" class="mobile-toggle" aria-label="Toggle Mobile Menu">
-                    <i class="fas fa-bars"></i>
-                </button>
+            <!-- GitHub -->
+            <a href="https://github.com/fahrizall29" target="_blank" rel="noopener noreferrer" class="contact-link-row">
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                </path>
+              </svg>
+              <div class="contact-link-meta">
+                <p class="contact-link-label">GitHub</p>
+                <p class="contact-link-value">github.com/fahrizall29</p>
+              </div>
+            </a>
+
+            <!-- Location -->
+            <div class="contact-link-row">
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <div class="contact-link-meta">
+                <p class="contact-link-label">Lokasi</p>
+                <p class="contact-link-value">Batang, Jawa Tengah, Indonesia</p>
+              </div>
             </div>
+          </div>
         </div>
-    </header>
 
-    <!-- Hero Section -->
-    <section class="hero-section" id="hero">
-        <div class="hero-bg-glow"></div>
-        <div class="container">
-            <div class="hero-grid">
-                <div class="hero-content">
-                    <div class="hero-tag">
-                        <i class="fas fa-sparkles"></i>
-                        <span>Corporate Communication · Visual Media · Event</span>
-                    </div>
+        <!-- Contact Right Interactive Form -->
+        <div class="contact-form-wrap reveal-right">
+          <h3 class="form-title">Kirim email</h3>
+          <p class="form-subtitle">Isi formulir ini untuk menyiapkan pesan email.</p>
 
-                    <h1 class="hero-title">
-                        <span id="hero-name">Muhammad Fahrizal</span>
-                        <span class="gradient-text" style="display:block; font-size: 2.1rem; margin-top: 0.5rem;"
-                            id="hero-title-text">
-                            Corporate Communication · Visual Media · Event & Client Relations
-                        </span>
-                    </h1>
-
-                    <p class="hero-bio">
-                        Lulusan Sistem Informasi dengan pengalaman media visual, pengelolaan konten, koordinasi event,
-                        dan komunikasi dengan klien. Terbiasa menyusun kebutuhan, jadwal, materi promosi, serta
-                        pelaporan dengan rapi.
-                    </p>
-
-                    <div class="hero-cta">
-                        <a href="#experience" class="btn-primary">
-                            <span>Jelajahi Pengalaman Kerja</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                        <a href="https://drive.google.com/file/d/14Ft5r4US7jnXeMQFjDgKgZ0F02ihi2EB/view?usp=sharing"
-                            target="_blank" rel="noopener noreferrer" class="btn-secondary" id="btn-cv-pdf">
-                            <i class="fas fa-file-pdf" style="color:#ef4444"></i>
-                            <span>Unduh Dokumen CV PDF</span>
-                            <i class="fas fa-external-link-alt" style="font-size:0.8rem;"></i>
-                        </a>
-                    </div>
-
-                    <div class="social-links">
-                        <a href="https://linkedin.com/in/muhammadfahrizal290504" target="_blank"
-                            rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"
-                            title="LinkedIn Profile">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="https://github.com/fahrizall29" target="_blank" rel="noopener noreferrer"
-                            class="social-icon" aria-label="GitHub" title="GitHub Profile">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://www.instagram.com/hrabb_/" target="_blank" rel="noopener noreferrer"
-                            class="social-icon" aria-label="Instagram" title="Instagram Profile">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="https://wa.me/6285803165340" target="_blank" rel="noopener noreferrer"
-                            class="social-icon" aria-label="WhatsApp" title="Hubungi via WhatsApp">
-                            <i class="fab fa-whatsapp"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="hero-avatar">
-                    <div class="hero-avatar-card">
-                        <div class="avatar-wrapper">
-                            <img src="potrait-formal.jpg" alt="Foto Formal Muhammad Fahrizal">
-                        </div>
-                        <div class="hero-badge-float">
-                            <i class="fas fa-check-circle" style="color:#10b981"></i>
-                            <div>
-                                <strong style="display:block; font-size:0.9rem;">Available for Opportunities</strong>
-                                <span style="font-size:0.75rem; color:var(--text-secondary)">Full-time · Remote ·
-                                    Onsite</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Timeline Section with Instagram Proof Links -->
-    <section class="experience-section" id="experience">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-subtitle">Career Path & Work Proof</span>
-                <h2 class="section-title">Pengalaman Kerja</h2>
+          <form class="contact-form" action="#" method="POST">
+            <div class="form-group">
+              <label class="form-label" for="contact-name">Nama atau perusahaan</label>
+              <input type="text" id="contact-name" name="name" class="form-input" placeholder="Nama Anda" required />
             </div>
 
-            <div class="timeline" id="experience-timeline">
-                <!-- Rendered dynamically by app.js from cv_data.js -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Core Expertise / Combined Skills Section -->
-    <section class="skills-section" id="skills">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-subtitle">Core Competencies</span>
-                <h2 class="section-title">Keahlian & Spesialisasi Utama</h2>
+            <div class="form-group">
+              <label class="form-label" for="contact-email">Alamat Email</label>
+              <input type="email" id="contact-email" name="email" class="form-input" placeholder="nama@perusahaan.com"
+                required />
             </div>
 
-            <div class="skills-grid" id="skills-grid">
-                <!-- Rendered dynamically by app.js from cv_data.js -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Featured Work Section -->
-    <section class="projects-section" id="projects">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-subtitle">Selected Work & Event Experience</span>
-                <h2 class="section-title">Karya & Pengalaman Pilihan</h2>
+            <div class="form-group">
+              <label class="form-label" for="contact-message">Pesan</label>
+              <textarea id="contact-message" name="message" class="form-textarea" rows="4"
+                placeholder="Tuliskan pesan Anda" required></textarea>
             </div>
 
-            <div class="projects-grid" id="projects-grid">
-                <!-- Rendered dynamically by app.js from cv_data.js -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Certifications Showcase Section -->
-    <section class="certs-section" id="certifications">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-subtitle">Credentials & Honors</span>
-                <h2 class="section-title">Sertifikasi Resmi & Badges Kompetensi</h2>
-            </div>
-
-            <div class="certs-grid" id="certs-grid">
-                <!-- Rendered dynamically by app.js from cv_data.js -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact-section" id="contact">
-        <div class="container">
-            <div class="contact-card">
-                <div class="contact-info">
-                    <h2 class="contact-title">Mari Berkolaborasi!</h2>
-                    <p class="contact-desc">
-                        Terbuka untuk peluang Corporate Communication, Admin Corporate Communication, Social Media,
-                        Visual Media, dan Event Coordination. Silakan hubungi saya melalui form atau kontak langsung di bawah ini.
-                    </p>
-
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <strong
-                                    style="display:block; font-size:0.85rem; color:var(--text-muted);">EMAIL</strong>
-                                <span>fahrizal55250@gmail.com</span>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <i class="fab fa-whatsapp"></i>
-                            <div>
-                                <strong style="display:block; font-size:0.85rem; color:var(--text-muted);">WHATSAPP /
-                                    TELEPON</strong>
-                                <span>+62 858-0316-5340</span>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <strong
-                                    style="display:block; font-size:0.85rem; color:var(--text-muted);">LOKASI</strong>
-                                <span>Batang, Jawa Tengah, Indonesia</span>
-                            </div>
-                        </div>
-
-                        <div class="contact-item">
-                            <i class="fab fa-github"></i>
-                            <div>
-                                <strong style="display:block; font-size:0.85rem; color:var(--text-muted);">GITHUB &
-                                    PORTAL LIVE</strong>
-                                <a href="https://github.com/fahrizall29" target="_blank"
-                                    rel="noopener noreferrer"
-                                    style="color:var(--accent-primary); text-decoration:underline;">https://github.com/fahrizall29</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <form class="contact-form" id="contact-form">
-                    <div class="form-group">
-                        <label class="form-label" for="contact-name">Nama Lengkap</label>
-                        <input type="text" id="contact-name" class="form-input" placeholder="Masukkan nama Anda"
-                            required>
-                    </div>
-
-                    <div class="form-group">
-                        <label class="form-label" for="contact-email">Alamat Email</label>
-                        <input type="email" id="contact-email" class="form-input" placeholder="nama@email.com" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label class="form-label" for="contact-message">Pesan / Diskusi Peluang Kerja</label>
-                        <textarea id="contact-message" class="form-textarea"
-                            placeholder="Tuliskan pesan Anda di sini..." required></textarea>
-                    </div>
-
-                    <button type="submit" class="btn-primary" style="justify-content:center; width:100%;">
-                        <span>Kirim Pesan</span>
-                        <i class="fas fa-paper-plane"></i>
-                    </button>
-                    <p style="margin-top:0.8rem; color:var(--text-muted); font-size:0.8rem;">Form akan membuka aplikasi email Anda.</p>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p> "Setiap detik punya cerita, setiap bingkai menyimpan kenangan. Menolak lupa melalui lensa dan
-                karya."</p>
-            <p> © 2026 Muhammad Fahrizal. All rights reserved. Built with passion & vision.</p>
-        </div>
-    </footer>
-
-    <!-- Certificate Image Lightbox Modal -->
-    <div class="modal" id="cert-modal" aria-hidden="true">
-        <div class="modal-content">
-            <button class="modal-close" id="modal-close" aria-label="Close modal">
-                <i class="fas fa-times"></i>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Siapkan email <span aria-hidden="true">&rarr;</span>
             </button>
-            <div class="modal-img-wrapper">
-                <img id="modal-img" src="" alt="Pratinjau Sertifikat">
-            </div>
-            <div class="modal-caption" id="modal-caption"></div>
+          </form>
         </div>
-    </div>
+      </div>
+    </section>
+  </main>
 
-    <!-- JavaScript Files -->
-    <script src="cv_data.js"></script>
-    <script src="app.js"></script>
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p style="color: #ffffff; font-weight: 600; margin-bottom: 0.3rem;">&copy; 2026 Muhammad Fahrizal. </p>
+        <p class="footer-verse">
+          QS. At-Tawbah: 105. &ldquo;Dan katakanlah: Bekerjalah kamu, maka Allah akan melihat pekerjaanmu,
+          begitu juga Rasul-Nya dan orang-orang mukmin.&rdquo;
+        </p>
+      </div>
+
+      <button class="footer-back-to-top" aria-label="Kembali ke bagian atas halaman">
+        <span>Kembali ke atas</span> <span aria-hidden="true">&uarr;</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- ACCESSIBLE LIGHTBOX MODAL FOR CERITFICAITONS -->
+  <div id="cert-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-labelledby="lightbox-title">
+    <div class="lightbox-content">
+      <button class="lightbox-close" aria-label="Tutup tampilan sertifikat">&times;</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="Pratinjau sertifikat" />
+      </div>
+      <div class="lightbox-caption">
+        <div class="lightbox-caption-text">
+          <h3 id="lightbox-title">Certificate</h3>
+          <p id="lightbox-issuer">Issuer</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN INTERACITVE LOGIC SCRIPT -->
+  <script src="js/main.js"></script>
 </body>
 
 </html>
